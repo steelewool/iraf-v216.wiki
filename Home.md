@@ -7,15 +7,15 @@ After a 5 year pause I'm back to trying to make IRAF work on a Raspberry Pi 4.
 Using the following set of commands I was able, on March 6, 2022 to get this to compile and run the test programs. The commands and
 output:
 
-  510  ./install
+  `510  ./install`
 
-  511  echo $PATH
+  `511  echo $PATH`
 
-  512  make linux
+  `512  make linux`
 
-  513  make sysgen 2>&1 |tee build.log
+  `513  make sysgen 2>&1 |tee build.log`
 
-  515  ./test/run_tests
+  `515  ./test/run_tests`
 
 ./test/run_tests 
 ecl.e: README.md 
