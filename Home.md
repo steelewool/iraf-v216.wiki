@@ -8,10 +8,13 @@ Using the following set of commands I was able, on March 6, 2022 to get this to 
 output:
 
   510  ./install
+
   511  echo $PATH
+
   512  make linux
+
   513  make sysgen 2>&1 |tee build.log
-  514  ls
+
   515  ./test/run_tests
 
 ./test/run_tests 
