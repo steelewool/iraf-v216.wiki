@@ -8,7 +8,6 @@ Using the following set of commands I was able, on March 6, 2022 to get this to 
 output:
 
   `510  ./install`
-
   `511  echo $PATH`
 
   `512  make linux`
